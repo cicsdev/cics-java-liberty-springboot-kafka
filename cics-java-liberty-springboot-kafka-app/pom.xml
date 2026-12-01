@@ -31,13 +31,14 @@
 		<!-- Spring Boot web support -->   
 	    <dependency>
 	     <groupId>org.springframework.boot</groupId>
-	      <artifactId>spring-boot-starter-web</artifactId>
+	      <artifactId>spring-boot-starter-webmvc</artifactId>
 	    </dependency>
 	
 		<!-- Compile against, but don't include TomCat in the runtime build --> 
+	    <!-- In Spring Boot 4.x, exclude only tomcat-runtime (provided by Liberty) -->
 	    <dependency>
 	      <groupId>org.springframework.boot</groupId>
-	      <artifactId>spring-boot-starter-tomcat</artifactId>
+	      <artifactId>spring-boot-starter-tomcat-runtime</artifactId>
 	      <scope>provided</scope>
 	    </dependency>
 	    
@@ -71,6 +72,14 @@
 	        <scope>provided</scope>
 	    </dependency>
 	
+	
+		<!-- OSGi component annotations for Liberty AuthData SPI -->
+		<dependency>
+			<groupId>org.osgi</groupId>
+			<artifactId>org.osgi.service.component.annotations</artifactId>
+			<version>1.5.1</version>
+			<scope>provided</scope>
+		</dependency>
 	</dependencies>
 
     <!-- ================================================================ -->
