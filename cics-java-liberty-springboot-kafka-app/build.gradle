@@ -62,6 +62,9 @@ repositories
 
 dependencies
 {
+    // OSGi component annotations for Liberty AuthData SPI
+    compileOnly("org.osgi:org.osgi.service.component.annotations:1.5.1")
+
     // BOM: CICS TS V6.1
     compileOnly enforcedPlatform("com.ibm.cics:com.ibm.cics.ts.bom:${project.property('cics.bom.version')}")
 
