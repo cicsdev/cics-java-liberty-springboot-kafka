@@ -1,3 +1,6 @@
+/**
+ * Copyright IBM Corp. 2026
+ */
 
 package com.ibm.cicsdev.springboot.kafka;
 
