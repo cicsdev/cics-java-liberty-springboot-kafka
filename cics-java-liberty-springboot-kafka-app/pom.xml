@@ -50,11 +50,11 @@
 	        <scope>provided</scope>
 	    </dependency>
 	
-		<!-- Spring Kafka -->
-	    <dependency>
-			<groupId>org.springframework.kafka</groupId>
-			<artifactId>spring-kafka</artifactId>
-	    </dependency>
+		<!-- Spring Kafka Starter -->
+		   <dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-kafka</artifactId>
+		   </dependency>
 		
 		<!-- Liberty Security APIs (WSSubject, JAAS, AuthData) -->
 		<dependency>

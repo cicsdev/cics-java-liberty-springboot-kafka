@@ -2,8 +2,7 @@
 <server description="CICS Liberty sample configuration">
     <!-- Enable features -->
     <featureManager>
-    	<feature>appSecurity-5.0</feature>
-        <feature>cicsts:security-1.0</feature>
+    	<feature>cicsts:security-1.0</feature>
 		<feature>concurrent-3.1</feature>
 		<feature>servlet-6.1</feature>
         <!-- <feature>passwordUtilities-1.0</feature>
@@ -60,11 +59,11 @@
     <!-- Obtain AES key from RACF key ring at runtime --> 
     <!--  <zosPasswordEncryptionKey keyring="safkeyring:///YOUR.KEYRING" label="Liberty" type="JCERACFKS"/>  -->
         
-    <!-- Option B: Credentials alias (AES-protected) --> 
-    <!-- <authData id="cicsSAF" user="<user_id>" password="{aes}ARI673meZr9vy...." /> -->    
+    <!-- Option B: Credentials alias (AES-protected) -->
+    <!-- <authData id="cicsSAF" user="<user_id>" password="{aes}&lt;password&gt;" /> --> <!-- pragma: allowlist secret -->
     
     <!--  (Optional) Use RACF key ring as SSL keystore  -->
-    <!-- <keyStore fileBased="false" id="defaultKeyStore" location="safkeyring:///YOUR.KEYRING" password="password" readOnly="true" type="JCERACFKS"/> -->
+    <!-- <keyStore fileBased="false" id="defaultKeyStore" location="safkeyring:///YOUR.KEYRING" password="password" readOnly="true" type="JCERACFKS"/> --> <!-- pragma: allowlist secret -->
     
     <ssl clientAuthenticationSupported="true" id="defaultSSLConfig" keyStoreRef="defaultKeyStore" sslProtocol="TLSv1.3,TLSv1.2"/>
     <cdi enableImplicitBeanArchives="false"/>
