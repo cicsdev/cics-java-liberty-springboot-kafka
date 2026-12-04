@@ -82,7 +82,7 @@ public class KafkaController
         // Verify authentication
         if (subject == null)
         {
-            ResponseEntity.status(HttpStatus.UNAUTHORIZED).body("ERROR: unauthenticated request");
+            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body("ERROR: unauthenticated request");
         }
 
         // 2. Store it for this topic
